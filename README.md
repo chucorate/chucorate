@@ -1,10 +1,10 @@
-# Sup <img src="gifs/wave.gif" width="40" align="center" />
+# Sup <img src="gifs/wave.gif" width="40" align="absmiddle" />
 
 I'm Matías Olate, and I go by ChuckOlate (pronounced `/tʃukolʌte/`).
 
 I'm an Applied Mathematics student at Universidad de Chile. I love problem solving and sharing what I learn along the way!
 
-I'm particularly interested in scientific computing, data analysis, machine learning and game development. If you're working on something related to these topics, chances are I may be interested <img src="gifs/polarbear.webp" width="20" align="center"  />. 
+I'm particularly interested in scientific computing, data analysis, machine learning and game development. If you're working on something related to these topics, chances are I may be interested <img src="gifs/polarbear.webp" width="20" align="absmiddle"  />. 
 
 ## Tools
 
