@@ -1,4 +1,4 @@
-# Sup <img src="gifs/wave.gif" width="40" align="absmiddle" />
+# Hello <img src="gifs/wave.gif" width="40" align="absmiddle" />
 
 I'm Matías Olate, and I go by ChuckOlate (pronounced `/tʃukolʌte/`).
 
@@ -10,7 +10,7 @@ I'm particularly interested in scientific computing, data analysis, machine lear
 
 I mainly use Python, specially for scientific computing and machine learning, but I've been getting into C++ recently. Check out all the tools I use here!
 
-[![My Skills](https://skillicons.dev/icons?i=py,pytorch,js,cpp,julia,latex,vscode,git,github,ps)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=py,pytorch,js,cpp,julia,vscode,git,github,latex,ps)](https://skillicons.dev)
 
 ## Some Stats
 
